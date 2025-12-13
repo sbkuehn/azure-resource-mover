@@ -1,0 +1,19 @@
+# PowerShell
+*.ps1xml
+*.psm1
+*.psd1
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Outputs
+out/
+*.json
+*.bicep
+
+# Secrets
+*.env
