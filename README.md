@@ -11,7 +11,7 @@ This repository contains example PowerShell scripts you can reuse for Azure Reso
   A basic end-to-end Resource Mover flow in PowerShell.
 
 - `scripts/powershell/02-resource-mover-auto-dependencies.ps1`  
-  A pattern for looping through required dependencies and adding them to the move collection.
+  Finds unresolved dependencies, then adds them to the move collection. Run it when script 01 stops on missing dependencies.
 
 - `scripts/powershell/03-policy-preflight.ps1`  
   Example policy assignment to validate your target landing zone before moving.
